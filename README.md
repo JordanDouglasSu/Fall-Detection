@@ -21,5 +21,5 @@ Pin Connections
 
 <br> Connect Wifi: ESP32-Thermal-Fall
 <br> Password: 12345678
-<br> Website: http://192.168.4.1/
+<br> Website: http://192.168.195.206/
 <br> Use the Folder "piper_fall_detect_v3/piper_fall_detect"
